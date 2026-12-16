@@ -33,7 +33,7 @@
     </div>
 
     <footer class="credit">
-      <p><span class="credit__part">Made by <a href="https://diegosaid.com">Diego Said Anaya</a></span> <span class="credit__part">· <a href="https://mundocognitivo.com">Mundo Cognitivo</a></span></p>
+      <p><span class="credit__part">Made by <a href="https://diegosaid.com">Diego A</a></span> <span class="credit__part">· <a href="https://mundocognitivo.com">Mundo Cognitivo</a></span></p>
     </footer>
   </div>
 </template>

@@ -8,7 +8,7 @@
     "example": "node App.js --example",
     "test": "node -e \"require('./src/AlgoWrapper'); require('./src/IPFSWrapper'); require('./src/AlgoIPFS'); console.log('modules load OK')\""
   },
-  "author": "Diego Said Anaya Mancilla",
+  "author": "Diego A",
   "license": "MIT",
   "engines": {
     "node": ">=18"
